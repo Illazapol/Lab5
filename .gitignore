@@ -1,0 +1,5 @@
+venv/
+*.pkl
+*.log
+*.old
+__pycache__/
